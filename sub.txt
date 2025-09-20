@@ -1,0 +1,12 @@
+# China
+vmess://eyJhZGQiOiAi127.0.0.1IiwgInBvcnQiOiAi4043IiwgImlkIjogImFiY2QtZWZnaCIsICJhaWQiOiAwLCAidHlwZSI6ICJ2bWVzcyIsICJyIjogMn0=
+# USA
+vmess://eyJhZGQiOiAi128.0.0.2IiwgInBvcnQiOiAi4043IiwgImlkIjogImFiY2QtZWZnaCIsICJhaWQiOiAwLCAidHlwZSI6ICJ2bWVzcyIsICJyIjogMn0=
+# Turkey
+vmess://eyJhZGQiOiAi129.0.0.3IiwgInBvcnQiOiAi4043IiwgImlkIjogImFiY2QtZWZnaCIsICJhaWQiOiAwLCAidHlwZSI6ICJ2bWVzcyIsICJyIjogMn0=
+# Germany
+vmess://eyJhZGQiOiAi130.0.0.4IiwgInBvcnQiOiAi4043IiwgImlkIjogImFiY2QtZWZnaCIsICJhaWQiOiAwLCAidHlwZSI6ICJ2bWVzcyIsICJyIjogMn0=
+# Japan
+vmess://eyJhZGQiOiAi131.0.0.5IiwgInBvcnQiOiAi4043IiwgImlkIjogImFiY2QtZWZnaCIsICJhaWQiOiAwLCAidHlwZSI6ICJ2bWVzcyIsICJyIjogMn0=
+# UK
+vmess://eyJhZGQiOiAi132.0.0.6IiwgInBvcnQiOiAi4043IiwgImlkIjogImFiY2QtZWZnaCIsICJhaWQiOiAwLCAidHlwZSI6ICJ2bWVzcyIsICJyIjogMn0=
